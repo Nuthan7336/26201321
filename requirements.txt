@@ -1,1 +1,11 @@
-
+numpy
+pandas
+matplotlib
+scikit-learn
+kagglehub
+seaborn
+ipywidgets
+os
+statsmodels.api
+google.colab
+IPython.display
